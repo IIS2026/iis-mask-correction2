@@ -1,0 +1,27 @@
+{
+  "generator_version": "m0gen-0.2",
+  "magnitudes": [
+    0.05,
+    0.1
+  ],
+  "tolerance": 0.01,
+  "min_obj_ratio": 0.01,
+  "max_obj_ratio": 0.8,
+  "sp_per_object": 150,
+  "boundary_sp_factor": 4,
+  "sp_compactness": 10.0,
+  "boundary_arc_fracs": [
+    0.15,
+    0.1,
+    0.07,
+    0.05
+  ],
+  "boundary_max_depth_frac": 0.6,
+  "sp_snap_overlap": 0.5,
+  "max_attempts": 60,
+  "min_click_depth": 5.0,
+  "min_island_px": 20,
+  "ignore_value": 128,
+  "base_seed": 2026,
+  "binarize": false
+}
