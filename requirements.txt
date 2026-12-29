@@ -1,0 +1,8 @@
+# analysis and figure scripts (model runs need the RITM / ClickSEG environments)
+numpy
+pandas
+scipy
+statsmodels
+scikit-image
+matplotlib
+pillow
